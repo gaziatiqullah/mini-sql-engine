@@ -1,4 +1,4 @@
-# Mini SQL Engine with Query Optimizer
+# Mini SQL Engine 
 
 ![Language](https://img.shields.io/badge/Language-C%20%7C%20Python-blue)
 ![Status](https://img.shields.io/badge/Status-Completed-green)
